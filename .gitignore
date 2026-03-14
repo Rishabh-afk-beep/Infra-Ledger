@@ -1,0 +1,92 @@
+# =========================
+# InfraLedger Workspace
+# =========================
+
+# ---- Secrets / environment ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# Project-specific env files
+infraledger-backend/.env
+infraledger-frontend/.env
+
+# ---- Python (backend) ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Virtual environments
+.venv/
+.venv311/
+venv/
+ENV/
+env/
+
+# Jupyter / local notebooks
+.ipynb_checkpoints/
+
+# Local databases / runtime files
+*.db
+*.sqlite
+*.sqlite3
+*.pid
+*.seed
+
+# ---- Node / frontend ----
+node_modules/
+dist/
+dist-ssr/
+.npm/
+.pnpm-store/
+.yarn/
+.parcel-cache/
+.vite/
+*.tsbuildinfo
+
+# Test reports / artifacts
+playwright-report/
+test-results/
+
+# ---- VS Code / IDE ----
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+
+# ---- OS junk ----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- Misc logs ----
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ---- Optional large model artifacts ----
+*.joblib
+
+# Keep docs and extracted notes tracked by default
